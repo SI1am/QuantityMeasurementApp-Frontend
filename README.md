@@ -84,6 +84,7 @@ If your backend runs on a different host or port, update the `API_URL` values in
 
 ## Troubleshooting
 
+
 - If HTTP calls fail, verify the backend is running and reachable at `http://localhost:8080`
 - If login/signup fails, check browser console errors and backend auth endpoints
 - For routing issues, confirm Angular is serving `src/main.ts` and `app.routes.ts` is configured correctly
